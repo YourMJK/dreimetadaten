@@ -5,10 +5,20 @@
   "veröffentlichungsdatum" : "2026-12-18",
   "links" : {
     "json" : "http://dreimetadaten.de/data/Serie/242/metadata.json",
-    "cover_dreifragezeichen" : "https://cdn.prod.website-files.com/67a0fbbab6c2dd9f092cc10c/69cd2fd03584e296ee4d348d_DDF_CD_242.jpg"
+    "artwork" : "http://dreimetadaten.de/data/Serie/242/artwork.webp",
+    "cover" : "http://dreimetadaten.de/data/Serie/242/cover.png",
+    "cover_dreifragezeichen" : "https://cdn.prod.website-files.com/67a0fbbab6c2dd9f092cc10c/69cd2fd03584e296ee4d348d_DDF_CD_242.jpg",
+    "appleMusic" : "https://music.apple.com/de/album/6823539999",
+    "bookbeat" : "https://www.bookbeat.com/de/book/2130482",
+    "amazonMusic" : "https://music.amazon.de/albums/B0HN7MY735",
+    "amazon" : "https://www.amazon.de/gp/product/B0HJ6PNX3D"
   },
   "ids" : {
-    "dreimetadaten" : 433
+    "dreimetadaten" : 433,
+    "appleMusic" : "6823539999",
+    "bookbeat" : "2130482",
+    "amazonMusic" : "B0HN7MY735",
+    "amazon" : "B0HJ6PNX3D"
   },
   "unvollständig" : true
 }
