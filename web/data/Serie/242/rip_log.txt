@@ -1,0 +1,121 @@
+X Lossless Decoder version 20250302 (157.2)
+
+XLD extraction logfile from 2026-12-19 15:23:46 +0100
+
+ / Die drei ??? - Folge 242: und das weiße Auge
+
+Used drive : ASUS BW-16D1HT (revision 3.01)
+Media type : Pressed CD
+
+Ripper mode             : XLD Secure Ripper
+Disable audio cache     : OK for the drive with a cache less than 1375KiB
+Make use of C2 pointers : NO
+Read offset correction  : 6
+Max retry count         : 20
+Gap status              : Analyzed, Appended
+
+TOC of the extracted CD
+     Track |   Start  |  Length  | Start sector | End sector 
+    ---------------------------------------------------------
+        1  | 00:00:00 | 14:42:59 |         0    |    66208   
+        2  | 14:42:59 | 12:31:34 |     66209    |   122567   
+        3  | 27:14:18 | 15:58:60 |    122568    |   194477   
+        4  | 43:13:03 | 13:44:03 |    194478    |   256280   
+        5  | 56:57:06 | 08:02:37 |    256281    |   292467   
+        6  | 64:59:43 | 11:44:71 |    292468    |   345338   
+
+AccurateRip Summary
+    Disc not found in AccurateRip DB.
+
+All Tracks
+    Filename : Die drei ??? - Folge 242： und das weiße Auge.m4a
+    CRC32 hash               : 845F94C7
+    CRC32 hash (skip zero)   : 50EA8FF1
+    Statistics
+        Read error                           : 0
+        Jitter error (maybe fixed)           : 0
+        Retry sector count                   : 0
+        Damaged sector count                 : 0
+
+Track 01
+    Pre-gap length : 00:02:00
+
+    CRC32 hash               : 77EC868C
+    CRC32 hash (skip zero)   : BEAFA759
+    AccurateRip v1 signature : 80CE46E9
+    AccurateRip v2 signature : C7DDCC99
+        ->Track not present in AccurateRip database.
+    Statistics
+        Read error                           : 0
+        Jitter error (maybe fixed)           : 0
+        Retry sector count                   : 0
+        Damaged sector count                 : 0
+
+Track 02
+
+    CRC32 hash               : E5B60311
+    CRC32 hash (skip zero)   : EB314FA2
+    AccurateRip v1 signature : DBF12C5A
+    AccurateRip v2 signature : 22963936
+        ->Track not present in AccurateRip database.
+    Statistics
+        Read error                           : 0
+        Jitter error (maybe fixed)           : 0
+        Retry sector count                   : 0
+        Damaged sector count                 : 0
+
+Track 03
+
+    CRC32 hash               : 34A78F58
+    CRC32 hash (skip zero)   : 546EF9E1
+    AccurateRip v1 signature : B69673BF
+    AccurateRip v2 signature : 67ADF8E1
+        ->Track not present in AccurateRip database.
+    Statistics
+        Read error                           : 0
+        Jitter error (maybe fixed)           : 0
+        Retry sector count                   : 0
+        Damaged sector count                 : 0
+
+Track 04
+
+    CRC32 hash               : FB8B70EC
+    CRC32 hash (skip zero)   : 403DB7B1
+    AccurateRip v1 signature : 192978A9
+    AccurateRip v2 signature : C1DE58D1
+        ->Track not present in AccurateRip database.
+    Statistics
+        Read error                           : 0
+        Jitter error (maybe fixed)           : 0
+        Retry sector count                   : 0
+        Damaged sector count                 : 0
+
+Track 05
+
+    CRC32 hash               : 73F26A21
+    CRC32 hash (skip zero)   : 1AF72296
+    AccurateRip v1 signature : 352CADE1
+    AccurateRip v2 signature : 31A307EC
+        ->Track not present in AccurateRip database.
+    Statistics
+        Read error                           : 0
+        Jitter error (maybe fixed)           : 0
+        Retry sector count                   : 0
+        Damaged sector count                 : 0
+
+Track 06
+
+    CRC32 hash               : C8C36925
+    CRC32 hash (skip zero)   : A4E42B88
+    AccurateRip v1 signature : 024E104B
+    AccurateRip v2 signature : 4C46BC53
+        ->Track not present in AccurateRip database.
+    Statistics
+        Read error                           : 0
+        Jitter error (maybe fixed)           : 0
+        Retry sector count                   : 0
+        Damaged sector count                 : 0
+
+No errors occurred
+
+End of status report

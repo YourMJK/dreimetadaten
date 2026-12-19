@@ -2,23 +2,163 @@
   "nummer" : 242,
   "titel" : "und das weiße Auge",
   "autor" : "Marco Sonnleitner",
+  "hörspielskriptautor" : "André Minninger",
+  "gesamtbeschreibung" : "Dinge verlieren über Nacht jegliche Farbe, Pflanzen sterben und ein Pudel verschwindet spurlos. Können die drei ??? dieses seltsame Rätsel lösen?\nIn den Santa Monica Mountains entdecken die Detektive ein dreieckiges, dunkelgraues Stück Wiese. Der eigenartige Fund bringt einen Fall ins Rollen, der es in sich hat. Die Freunde kommen einem wertvollen Edelstein auf die Spur, der vor langer Zeit gestohlen wurde. Doch sie sind nicht die Einzigen, die auf der Suche nach dem Herz der Nacht sind. Auch die dunkle Zauberin will sich den Stein zurückholen. Können Justus, Peter und Bob ihrem Fluch entkommen?",
+  "kurzbeschreibung" : "Dinge verlieren über Nacht jegliche Farbe, Pflanzen sterben und ein Pudel verschwindet spurlos. Können die drei ??? dieses seltsame Rätsel lösen?",
+  "beschreibung" : "In den Santa Monica Mountains entdecken die Detektive ein dreieckiges, dunkelgraues Stück Wiese. Der eigenartige Fund bringt einen Fall ins Rollen, der es in sich hat. Die Freunde kommen einem wertvollen Edelstein auf die Spur, der vor langer Zeit gestohlen wurde. Doch sie sind nicht die Einzigen, die auf der Suche nach dem Herz der Nacht sind. Auch die dunkle Zauberin will sich den Stein zurückholen. Können Justus, Peter und Bob ihrem Fluch entkommen?",
   "veröffentlichungsdatum" : "2026-12-18",
+  "gesamtdauer" : 4604520,
+  "kapitel" : [
+    {
+      "titel" : "Flaky",
+      "start" : 0,
+      "end" : 882787
+    },
+    {
+      "titel" : "Die düstere Villa",
+      "start" : 882787,
+      "end" : 1634240
+    },
+    {
+      "titel" : "Das Herz der Nacht",
+      "start" : 1634240,
+      "end" : 2593040
+    },
+    {
+      "titel" : "Flora Easydove",
+      "start" : 2593040,
+      "end" : 3417080
+    },
+    {
+      "titel" : "Blauer Staub",
+      "start" : 3417080,
+      "end" : 3899573
+    },
+    {
+      "titel" : "Eingeschworenes Trio",
+      "start" : 3899573,
+      "end" : 4604520
+    }
+  ],
+  "sprechrollen" : [
+    {
+      "rolle" : "Erzähler",
+      "sprecher" : "Axel Milberg"
+    },
+    {
+      "rolle" : "Justus Jonas, Erster Detektiv",
+      "sprecher" : "Oliver Rohrbeck"
+    },
+    {
+      "rolle" : "Peter Shaw, Zweiter Detektiv",
+      "sprecher" : "Jens Wawrczeck"
+    },
+    {
+      "rolle" : "Bob Andrews, Recherchen und Archiv",
+      "sprecher" : "Andreas Fröhlich"
+    },
+    {
+      "rolle" : "Rosalind Harker",
+      "sprecher" : "Angela Stresemann"
+    },
+    {
+      "rolle" : "Olivia",
+      "sprecher" : "Christiane Leuchtmann"
+    },
+    {
+      "rolle" : "Elvira",
+      "sprecher" : "Monika Werner"
+    },
+    {
+      "rolle" : "Hermine",
+      "sprecher" : "Philine Peters-Arnolds"
+    },
+    {
+      "rolle" : "Alina Darinikov",
+      "sprecher" : "Rita Ringheanu"
+    },
+    {
+      "rolle" : "Flora Easydove",
+      "sprecher" : "Pat Murphy"
+    },
+    {
+      "rolle" : "Fedor",
+      "sprecher" : "Igor Hochlowkin"
+    },
+    {
+      "rolle" : "Mida",
+      "sprecher" : "Grigory Kofman"
+    },
+    {
+      "rolle" : "Carter Silverstein",
+      "sprecher" : "Marcel Saibert"
+    },
+    {
+      "rolle" : "Inspektor Baker",
+      "sprecher" : "Jonathan Elias Weiske"
+    }
+  ],
   "links" : {
     "json" : "http://dreimetadaten.de/data/Serie/242/metadata.json",
+    "ffmetadata" : "http://dreimetadaten.de/data/Serie/242/ffmetadata.txt",
     "artwork" : "http://dreimetadaten.de/data/Serie/242/artwork.webp",
     "cover" : "http://dreimetadaten.de/data/Serie/242/cover.png",
-    "cover_dreifragezeichen" : "https://cdn.prod.website-files.com/67a0fbbab6c2dd9f092cc10c/69cd2fd03584e296ee4d348d_DDF_CD_242.jpg",
+    "cover_itunes" : "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/02/87/1202870c-2ce3-78a1-44d4-a82e78856419/196873623511.jpg/3000x0w.jpg",
+    "cover_dreifragezeichen" : "https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/produkte/hoerspiele/01_ab_213/ddf-242.jpg",
+    "dreifragezeichen" : "https://www.dreifragezeichen.de/produktwelt/details/das-weisse-auge",
     "appleMusic" : "https://music.apple.com/de/album/6823539999",
+    "spotify" : "https://open.spotify.com/intl-de/album/7u4lpU0sH9vcpd9c3OAk2R",
     "bookbeat" : "https://www.bookbeat.com/de/book/2130482",
     "amazonMusic" : "https://music.amazon.de/albums/B0HN7MY735",
-    "amazon" : "https://www.amazon.de/gp/product/B0HJ6PNX3D"
+    "amazon" : "https://www.amazon.de/gp/product/B0HJ6PNX3D",
+    "youTubeMusic" : "https://music.youtube.com/browse/MPREb_WUktXhTz2z3",
+    "deezer" : "https://www.deezer.com/de/album/1123100022"
   },
   "ids" : {
     "dreimetadaten" : 433,
     "appleMusic" : "6823539999",
+    "spotify" : "7u4lpU0sH9vcpd9c3OAk2R",
     "bookbeat" : "2130482",
     "amazonMusic" : "B0HN7MY735",
-    "amazon" : "B0HJ6PNX3D"
+    "amazon" : "B0HJ6PNX3D",
+    "youTubeMusic" : "MPREb_WUktXhTz2z3",
+    "deezer" : "1123100022"
   },
-  "unvollständig" : true
+  "medien" : [
+    {
+      "tracks" : [
+        {
+          "titel" : "Flaky",
+          "start" : 0,
+          "end" : 882787
+        },
+        {
+          "titel" : "Die düstere Villa",
+          "start" : 882787,
+          "end" : 1634240
+        },
+        {
+          "titel" : "Das Herz der Nacht",
+          "start" : 1634240,
+          "end" : 2593040
+        },
+        {
+          "titel" : "Flora Easydove",
+          "start" : 2593040,
+          "end" : 3417080
+        },
+        {
+          "titel" : "Blauer Staub",
+          "start" : 3417080,
+          "end" : 3899573
+        },
+        {
+          "titel" : "Eingeschworenes Trio",
+          "start" : 3899573,
+          "end" : 4604520
+        }
+      ],
+      "ripLog" : "http://dreimetadaten.de/data/Serie/242/rip_log.txt"
+    }
+  ]
 }
