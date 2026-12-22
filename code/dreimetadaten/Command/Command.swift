@@ -8,12 +8,13 @@
 import Foundation
 import CommandLineTool
 import ArgumentParser
+import Files
 
 @main
 struct Command: AsyncParsableCommand {
 	static let configuration = CommandConfiguration(
 		commandName: executableName,
-		version: "2.10.7",
+		version: "2.10.8",
 		subcommands: [Load.self, Export.self, WebBuild.self, Import.self, Test.self],
 		helpMessageLabelColumnWidth: 20
 	)

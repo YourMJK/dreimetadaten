@@ -33,9 +33,7 @@ extension Command.Export {
 				throw ArgumentsError.invalidURL(string: webDataURLString)
 			}
 			
-			if !FileManager.default.fileExists(at: jsonDirectoryURL) {
-				try FileManager.default.createDirectory(at: jsonDirectoryURL, withIntermediateDirectories: false)
-			}
+			try FileManager.default.createDirectoryIfNotExists(at: jsonDirectoryURL)
 			
 			let dbQueue = try DatabaseQueue(path: databaseFilePath)
 			try dbQueue.read { db in

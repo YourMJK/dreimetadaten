@@ -27,9 +27,7 @@ extension Command.Export {
 		func run() throws {
 			let tsvDirectoryURL = URL(filePath: tsvDirectoryPath, directoryHint: .isDirectory)
 			
-			if !FileManager.default.fileExists(at: tsvDirectoryURL) {
-				try FileManager.default.createDirectory(at: tsvDirectoryURL, withIntermediateDirectories: false)
-			}
+			try FileManager.default.createDirectoryIfNotExists(at: tsvDirectoryURL)
 			
 			let dbQueue = try DatabaseQueue(path: databaseFilePath)
 			try dbQueue.read { db in
